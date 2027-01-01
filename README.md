@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Surya 2026 logo" width="96"></p>
 <h1 align="center">Surya 2026</h1>
 <p align="center">689M vision-language model for document OCR, layout analysis, reading order and table recognition in 90+ languages, served locally through vLLM or llama.cpp</p>
+<p align="center"><b>Surya 2026 0.24.1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -165,6 +166,14 @@ Run pip uninstall surya-ocr in the environment where it was installed. If you ra
 The first was captured on this machine on 31 December 2026 from github.com/datalab-to/surya, showing 21.7k stars, the about panel with the topic list, the master branch and the latest commit. The second is static/images/newspaper_layout.png from the repository, an annotated Surya output for a newspaper page with PageHeader and SectionHeader boxes drawn over the scan.
 
 </details>
+
+<details>
+<summary>Where can I download Surya 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Surya 2026 0.24.1 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: surya 2026 free download, surya 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
